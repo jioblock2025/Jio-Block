@@ -1,0 +1,10 @@
+[package]
+name = "jio-crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+secp256k1 = { version = "0.28", features = ["rand", "rand-std"] }
+hex = { workspace = true }
+thiserror = { workspace = true }

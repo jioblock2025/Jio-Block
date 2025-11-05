@@ -1,0 +1,27 @@
+[package]
+name = "jio-consensus"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+tokio = { workspace = true }
+bincode = { workspace = true }
+jio-consensus-core = { path = "../core" }
+jio-consensus-model = { path = "../model" }
+jio-math = { path = "../../math" }
+jio-hashes = { path = "../../hashes" }
+jio-crypto = { path = "../../crypto" }
+jio-database = { path = "../../database" }
+jio-p2p = { path = "../../p2p" }
+async-trait = "0.1"
+tempfile = "3.0"
+tracing = "0.1"
+metrics = "0.21"
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[[bench]]
+name = "consensus_bench"
+harness = false

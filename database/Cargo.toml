@@ -1,0 +1,13 @@
+[package]
+name = "jio-database"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rocksdb = "0.21"
+serde = { workspace = true }
+tokio = { workspace = true }
+parking_lot = "0.12"
+
+[dev-dependencies]
+tempfile = "3.0"

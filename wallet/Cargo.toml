@@ -1,0 +1,11 @@
+[package]
+name = "jio-wallet"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jio-wallet-core = { path = "core" }
+jio-wallet-keys = { path = "keys" }
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.0", features = ["full"] }
+bincode = "1.3"

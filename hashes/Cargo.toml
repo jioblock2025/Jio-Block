@@ -1,0 +1,10 @@
+[package]
+name = "jio-hashes"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+sha3 = "0.10"
+blake3 = "1.5"
+jio-math = { path = "../math" }
